@@ -1,0 +1,64 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- Environment & secrets ----
+.env
+.env.*
+!.env.example
+*.local
+secrets/
+*.key
+*.pem
+
+# ---- Data & model artifacts (keep these out of git) ----
+data/raw/
+data/interim/
+data/processed/
+*.parquet
+*.csv
+!sample-project/**/sample_*.csv
+*.bin
+*.pt
+*.onnx
+*.gguf
+models/
+checkpoints/
+.cache/
+vector_store/
+*.index
+*.faiss
+
+# ---- Notebooks ----
+.ipynb_checkpoints/
+
+# ---- Experiment tracking ----
+mlruns/
+wandb/
+.neptune/
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ---- Logs ----
+logs/
+*.log
