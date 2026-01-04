@@ -43,7 +43,8 @@ ai-architect-template/
 │   ├── 07-monitoring-observability.md
 │   ├── 08-responsible-ai-governance.md
 │   ├── architecture/      # Reference architectures (classic ML, RAG, agentic, fine-tuning)
-│   └── patterns/          # Cross-cutting patterns (prompting, eval, cost, security)
+│   └── patterns/          # Cross-cutting patterns (harness & loop engineering, prompting,
+│                          #   evaluation, cost, security)
 ├── templates/             # Reusable, fill-in-the-blank project documents
 └── sample-project/        # SupportGenie: one project that exercises every stage
     ├── docs/              # Every template, filled in for a real scenario
@@ -92,6 +93,12 @@ flowchart LR
 
 Responsible AI and governance are **not a final gate** — they run across every stage.
 
+> **Featured deep-dive — [Harness & Loop Engineering](docs/patterns/harness-and-loop-engineering.md):**
+> the reusable evaluation *harness* plus the feedback *loops* (inner/outer loop and the data
+> flywheel) that make an AI system improve every week. It is the thread connecting
+> experimentation, evaluation, deployment, and monitoring — arguably the most important
+> capability a serious AI team builds.
+
 ---
 
 ## Design principles
@@ -101,9 +108,12 @@ Responsible AI and governance are **not a final gate** — they run across every
 2. **Evaluation is the product.** If you cannot measure quality, you cannot ship or improve it.
 3. **Boring infrastructure, interesting models.** Keep the platform predictable so the
    modeling work can be experimental.
-4. **Documents are interfaces.** Charters, ADRs, model cards, and runbooks let teams move
+4. **Engineer the loop, not just the model.** Build the evaluation harness and feedback
+   loops that let the system improve continuously — see
+   [Harness & Loop Engineering](docs/patterns/harness-and-loop-engineering.md).
+5. **Documents are interfaces.** Charters, ADRs, model cards, and runbooks let teams move
    fast without re-litigating decisions.
-5. **Responsible by default.** Privacy, safety, and accountability are designed in, not added later.
+6. **Responsible by default.** Privacy, safety, and accountability are designed in, not added later.
 
 ---
 

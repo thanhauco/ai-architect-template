@@ -10,6 +10,7 @@ measure.* The evaluation harness is as much a deliverable as the model.
 
 - It converts "it feels good" into "it scores 0.88 groundedness, above our 0.85 bar."
 - It is the same harness used in [experimentation](03-experimentation.md) — build it once.
+  See the [Harness & Loop Engineering](patterns/harness-and-loop-engineering.md) pattern for how.
 - It anchors [monitoring](07-monitoring-observability.md): production quality is judged
   against offline baselines.
 
