@@ -61,7 +61,8 @@ flowchart LR
 ```
 
 Every production failure is a gift: add it to the [evaluation](05-evaluation.md) test set so
-the system can never regress on it again.
+the system can never regress on it again. This is the **data flywheel** at the heart of the
+[Harness & Loop Engineering](patterns/harness-and-loop-engineering.md) pattern.
 
 ## Key activities
 

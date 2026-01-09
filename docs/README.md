@@ -20,7 +20,8 @@ architecture and pattern references as needed.
 ## Reference material
 
 - [Architecture →](architecture/README.md) — proven system shapes (classic ML, RAG, agentic, fine-tuning).
-- [Patterns →](patterns/README.md) — cross-cutting techniques (prompting, evaluation, cost, security).
+- [Patterns →](patterns/README.md) — cross-cutting techniques, including
+  [Harness & Loop Engineering](patterns/harness-and-loop-engineering.md), prompting, evaluation, cost, and security.
 
 ## How each stage guide is structured
 
