@@ -30,6 +30,8 @@ secrets/
 data/raw/
 data/interim/
 data/processed/
+# generated knowledge index from the sample project's build_index step
+sample-project/data/index/
 *.parquet
 *.csv
 !sample-project/**/sample_*.csv
