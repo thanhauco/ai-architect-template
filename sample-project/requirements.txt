@@ -1,0 +1,24 @@
+# SupportGenie sample skeleton.
+# The evaluation harness and pipeline below run on the standard library alone
+# (so you can `python src/evaluation/run_eval.py` with no setup).
+#
+# The packages below are what a REAL deployment would use in place of the
+# illustrative local stubs (marked `# STUB:` in the code). They are intentionally
+# left unpinned-to-exact-builds here because this is a reference skeleton, not a
+# production lockfile — pin precisely in a real project.
+
+# --- API ---
+fastapi
+uvicorn[standard]
+
+# --- Retrieval / data (production swaps the local stubs for these) ---
+# psycopg[binary]        # Postgres + pgvector client
+# pgvector               # vector type support
+# rank-bm25              # keyword retrieval (or Postgres full-text)
+
+# --- Models (production) ---
+# openai                 # or your hosted LLM + embeddings provider
+# sentence-transformers  # cross-encoder reranker
+
+# --- Dev ---
+pytest
