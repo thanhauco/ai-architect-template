@@ -65,7 +65,7 @@ sample-project/
 
 ```mermaid
 flowchart LR
-    User[Customer / Agent] --> API[/ask API]
+    User[Customer / Agent] --> API["/ask API"]
     API --> RET[Hybrid retrieve<br/>BM25 + vector]
     RET --> RR[Rerank<br/>cross-encoder]
     RR --> CTX[Assemble context]
